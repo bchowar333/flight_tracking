@@ -45,7 +45,7 @@ app.use(function (req, res, next) {
   console.log("+++++++++ in app.use() +++++++++++ ")
 
   // +++++++++++++++++++++++++++++++++++++++++++++++
-  // Elastic IP Address of EC2 Node/Express Server
+  // Elastic IP Address of EC2 Node/Express Server1
   // +++++++++++++++++++++++++++++++++++++++++++++++
   const allowedOrigins = ['http://34.206.222.13']
 
